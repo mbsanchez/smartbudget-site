@@ -1,6 +1,6 @@
 # SmartBudget — Privacy Policy
 
-_Last updated: December 15, 2026_
+_Last updated: December 24, 2026_
 
 This Privacy Policy describes how SmartBudget ("we", "us", or "our") collects,
 uses and shares information when you use our mobile application ("App").
@@ -86,12 +86,36 @@ strong, unique password and to sign out of shared devices.
 
 - Your account and financial data are retained for as long as your account is
   active.
-- You can ask us to delete your account and all associated data at any time by
-  emailing **manuelbsan@gmail.com** from the address linked to your account.
 - Crash reports in Sentry are retained according to Sentry's free-tier
   retention policy (90 days by default).
-- When you delete your account, we will remove or anonymise your personal data
-  within 30 days, subject to any legal retention requirements.
+
+### Deleting your account
+
+You can delete your account at any time from inside the App:
+**More → Settings → Delete my account**, then confirm with your password.
+The deletion takes effect immediately and cannot be undone.
+
+What is deleted:
+
+- Your account: email address, password and sign-in.
+- Every family where you are the only member, with all of its data (accounts,
+  transactions, budgets and the rest).
+- The invitation codes you created.
+- All SmartBudget data stored on the device you delete from.
+
+What stays:
+
+- In families you share with other people, the entries you created
+  (transactions, accounts, and so on) stay for the remaining members, because
+  they are part of that family's shared records. The display name you used in
+  that family may remain inside those encrypted records. They are no longer
+  linked to any account.
+
+If you are the principal of a family that still has other members, they must
+leave the family before you can delete your account.
+
+If you cannot use the App, email **manuelbsan@gmail.com** from the address
+linked to your account and we will delete it for you.
 
 ---
 
